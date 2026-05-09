@@ -1,0 +1,23 @@
+artifact_path: file:///C:/Users/MSI-PC/Desktop/parapharmacie_app/mlruns/773775006797444680/models/m-80c90c3300de4938b6483da5ead4fb1b/artifacts
+flavors:
+  python_function:
+    env:
+      conda: conda.yaml
+      virtualenv: python_env.yaml
+    loader_module: mlflow.sklearn
+    model_path: model.pkl
+    predict_fn: predict
+    python_version: 3.11.4
+  sklearn:
+    code: null
+    pickled_model: model.pkl
+    serialization_format: cloudpickle
+    sklearn_version: 1.2.2
+    skops_trusted_types: null
+mlflow_version: 3.11.1
+model_id: m-80c90c3300de4938b6483da5ead4fb1b
+model_size_bytes: 4524129
+model_uuid: m-80c90c3300de4938b6483da5ead4fb1b
+prompts: null
+run_id: b624b0079f1f4fe38dd31a7faa465848
+utc_time_created: '2026-04-27 17:51:20.467450'

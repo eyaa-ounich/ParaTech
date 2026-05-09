@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/MSI-PC/Desktop/parapharmacie_app/mlruns/773775006797444680/models/m-1c35e8ba4cd94848830c0c769eddf15d/artifacts
+creation_timestamp: 1777140912863
+experiment_id: '773775006797444680'
+last_updated_timestamp: 1777140915989
+model_id: m-1c35e8ba4cd94848830c0c769eddf15d
+model_type: null
+name: segmentation_model
+source_run_id: d8dee92bc87a4fb38a8fa013c38ce67f
+status: 2
+status_message: null

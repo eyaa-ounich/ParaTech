@@ -1,0 +1,45 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<title>Prediction de Risque</title>
+<style>
+body { font-family: Arial, sans-serif; background: linear-gradient(135deg, #667eea, #764ba2); color: white; text-align: center; padding: 50px; min-height: 100vh; margin: 0; }
+h1 { font-size: 2.5em; margin-bottom: 10px; }
+.card { background: rgba(255,255,255,0.15); padding: 40px; border-radius: 15px; max-width: 500px; margin: 30px auto; }
+input[type=text] { width: 80%; padding: 14px; font-size: 1.1em; border-radius: 8px; border: none; margin-bottom: 20px; color: #333; }
+button { padding: 12px 35px; font-size: 1.1em; background: white; color: #667eea; border: none; border-radius: 8px; cursor: pointer; }
+button:hover { background: #f0f0f0; }
+.result { margin-top: 30px; font-size: 1.4em; font-weight: bold; padding: 20px; border-radius: 10px; }
+.SAFE { background: rgba(29,158,117,0.7); }
+.MODERATE { background: rgba(239,159,39,0.7); }
+.RISKY { background: rgba(226,75,74,0.7); }
+a { color: white; text-decoration: none; opacity: 0.8; }
+</style>
+</head>
+<body>
+<h1>&#128300; Prediction de Risque Produit</h1>
+<div class="card">
+  <form method="POST" action="/predict">
+    <p>Entrez le nom du produit :</p>
+    <input type="text" name="nom_produit" placeholder="Ex: PAMPERS, AVENE, DUCRAY..." required />
+    <br>
+    <button type="submit">Analyser</button>
+  </form>
+
+  {% if prediction %}
+  <div class="result {{ prediction }}">
+    <p>Produit : <strong>{{ nom }}</strong></p>
+    <p>Resultat : <strong>{{ prediction }}</strong></p>
+    <p>Confiance : {{ probability }}%</p>
+  </div>
+  {% endif %}
+
+  {% if error %}
+  <p style="color:#ffcccc;">{{ error }}</p>
+  {% endif %}
+</div>
+<br>
+<a href="/">&#8592; Retour a l'accueil</a>
+</body>
+</html>

@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/MSI-PC/Desktop/parapharmacie_app/mlruns/773775006797444680/f703ec7f63e147a89c4994e085627395/artifacts
+end_time: 1777141552073
+entry_point_name: ''
+experiment_id: '773775006797444680'
+lifecycle_stage: active
+run_id: f703ec7f63e147a89c4994e085627395
+run_name: Segmentation_KMeans_k3
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1777141548650
+status: 3
+tags: []
+user_id: MSI-PC

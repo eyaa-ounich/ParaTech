@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/MSI-PC/Desktop/parapharmacie_app/mlruns/773775006797444680/19e578a34adf43e9aab966fab8858397/artifacts
+end_time: 1777312304164
+entry_point_name: ''
+experiment_id: '773775006797444680'
+lifecycle_stage: active
+run_id: 19e578a34adf43e9aab966fab8858397
+run_name: Recommandation_TFIDF
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1777312304070
+status: 3
+tags: []
+user_id: MSI-PC

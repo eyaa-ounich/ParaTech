@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/MSI-PC/Desktop/parapharmacie_app/mlruns/773775006797444680/models/m-80c90c3300de4938b6483da5ead4fb1b/artifacts
+creation_timestamp: 1777312280412
+experiment_id: '773775006797444680'
+last_updated_timestamp: 1777312294578
+model_id: m-80c90c3300de4938b6483da5ead4fb1b
+model_type: null
+name: classification_model
+source_run_id: b624b0079f1f4fe38dd31a7faa465848
+status: 2
+status_message: null

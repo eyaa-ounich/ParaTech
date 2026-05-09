@@ -1,0 +1,10 @@
+artifact_location: file:///C:/Users/MSI-PC/Desktop/parapharmacie_app/mlruns/773775006797444680/models/m-ddbd8034646944ac81ffc9260c67c9a2/artifacts
+creation_timestamp: 1777140909354
+experiment_id: '773775006797444680'
+last_updated_timestamp: 1777140912558
+model_id: m-ddbd8034646944ac81ffc9260c67c9a2
+model_type: null
+name: regression_model
+source_run_id: 530f2188d4184deea9a81894d49572f1
+status: 2
+status_message: null

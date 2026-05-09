@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/MSI-PC/Desktop/parapharmacie_app/mlruns/773775006797444680/58add4aade784960a3dcbd787f9b7ff0/artifacts
+end_time: 1777140909063
+entry_point_name: ''
+experiment_id: '773775006797444680'
+lifecycle_stage: active
+run_id: 58add4aade784960a3dcbd787f9b7ff0
+run_name: Classification_RF_n100_depth10
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1777140901639
+status: 3
+tags: []
+user_id: MSI-PC

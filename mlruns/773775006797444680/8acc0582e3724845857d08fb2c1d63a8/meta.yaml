@@ -1,0 +1,14 @@
+artifact_uri: file:///C:/Users/MSI-PC/Desktop/parapharmacie_app/mlruns/773775006797444680/8acc0582e3724845857d08fb2c1d63a8/artifacts
+end_time: 1777312299601
+entry_point_name: ''
+experiment_id: '773775006797444680'
+lifecycle_stage: active
+run_id: 8acc0582e3724845857d08fb2c1d63a8
+run_name: Regression_RF_n200_depth15
+source_name: ''
+source_type: 4
+source_version: ''
+start_time: 1777312294684
+status: 3
+tags: []
+user_id: MSI-PC
